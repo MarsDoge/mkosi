@@ -617,6 +617,7 @@ class Architecture(StrEnum):
             Architecture.x86_64:   "q35",
             Architecture.arm:      "virt",
             Architecture.arm64:    "virt",
+            Architecture.loongarch64: "virt",
             Architecture.s390:     "s390-ccw-virtio",
             Architecture.s390x:    "s390-ccw-virtio",
             Architecture.ppc:      "pseries",
